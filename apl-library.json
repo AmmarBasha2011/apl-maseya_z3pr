@@ -1,0 +1,20 @@
+{
+  "name": "maseya_z3pr",
+  "package": "maseya-z3pr",
+  "version": "1.0.0",
+  "title": "مكتبة maseya_z3pr — مكتبة maseya للغة APL للغة APL",
+  "description": "مكتبة maseya للغة APL. كلمات عربية للغة APL تلف حزمة maseya.",
+  "entry": "maseya_z3pr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "maseya-z3pr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "maseya_z3pr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-maseya_z3pr"
+}

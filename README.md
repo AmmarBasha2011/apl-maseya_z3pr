@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة maseya_z3pr للغة APL
 
 مكتبة maseya للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `maseya`.
